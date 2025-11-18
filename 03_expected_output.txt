@@ -1,0 +1,10 @@
+--- Car Wash Order Processing Start ---
+Processed order 101 for John Mugabe (Basic Wash)
+Processed order 102 for John Mugabe (Interior Cleaning)
+Processed order 103 for Alice Uwimana (VIP Package)
+Processed order 104 for Eric Ndayishimiye (Full Wash)
+--- Final Summary ---
+Customer: Eric Ndayishimiye
+Total Orders: 4
+Total Amount: 60000
+--- End of Program ---
